@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.*
+*.log
+creds.json
+auth_info_baileys/
+session/
+sessions/
+.npm/
